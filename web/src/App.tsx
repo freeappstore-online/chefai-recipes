@@ -46,7 +46,7 @@ const inputStyle: React.CSSProperties = {
   width: "100%",
   borderRadius: "0.75rem",
   padding: "0.6rem 0.75rem",
-  fontSize: "0.9rem",
+  fontSize: "max(16px, 1rem)",
   outline: "none",
   boxSizing: "border-box",
   background: "var(--panel)",
