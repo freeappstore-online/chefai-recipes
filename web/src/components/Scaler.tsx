@@ -91,7 +91,7 @@ export function Scaler() {
           placeholder="e.g. Fluffy Pancakes"
           style={{
             width: "100%", borderRadius: "0.75rem", padding: "0.6rem 1rem",
-            fontSize: "0.95rem", outline: "none", boxSizing: "border-box",
+            fontSize: "max(16px, 1rem)", outline: "none", boxSizing: "border-box",
             background: "var(--panel)", border: "1px solid var(--line)", color: "var(--ink)",
             fontFamily: "inherit",
           }}
@@ -111,7 +111,7 @@ export function Scaler() {
             onChange={(e) => { setOriginalPortions(Math.max(1, parseInt(e.target.value) || 1)); setScaled(false); }}
             style={{
               width: "100%", borderRadius: "0.75rem", padding: "0.6rem 1rem",
-              fontSize: "0.95rem", outline: "none", boxSizing: "border-box",
+              fontSize: "max(16px, 1rem)", outline: "none", boxSizing: "border-box",
               background: "var(--panel)", border: "1px solid var(--line)", color: "var(--ink)",
               fontFamily: "inherit",
             }}
@@ -126,7 +126,7 @@ export function Scaler() {
             onChange={(e) => { setTargetPortions(parseInt(e.target.value)); setScaled(false); }}
             style={{
               width: "100%", borderRadius: "0.75rem", padding: "0.6rem 1rem",
-              fontSize: "0.95rem", outline: "none", boxSizing: "border-box",
+              fontSize: "max(16px, 1rem)", outline: "none", boxSizing: "border-box",
               background: "var(--panel)", border: "1px solid var(--line)", color: "var(--ink)",
               fontFamily: "inherit", cursor: "pointer",
             }}
@@ -157,7 +157,7 @@ export function Scaler() {
                 placeholder="1"
                 style={{
                   width: "4.5rem", flexShrink: 0, borderRadius: "0.75rem", padding: "0.5rem 0.6rem",
-                  fontSize: "0.875rem", outline: "none", textAlign: "center",
+                  fontSize: "max(16px, 1rem)", outline: "none", textAlign: "center",
                   background: "var(--panel)", border: "1px solid var(--line)", color: "var(--ink)",
                   fontFamily: "inherit",
                 }}
@@ -168,7 +168,7 @@ export function Scaler() {
                 onChange={(e) => updateIngredient(ing.id, "unit", e.target.value)}
                 style={{
                   width: "5.5rem", flexShrink: 0, borderRadius: "0.75rem", padding: "0.5rem 0.4rem",
-                  fontSize: "0.875rem", outline: "none",
+                  fontSize: "max(16px, 1rem)", outline: "none",
                   background: "var(--panel)", border: "1px solid var(--line)", color: "var(--ink)",
                   fontFamily: "inherit", cursor: "pointer",
                 }}
@@ -184,7 +184,7 @@ export function Scaler() {
                 placeholder={`Ingredient ${idx + 1}`}
                 style={{
                   flex: 1, borderRadius: "0.75rem", padding: "0.5rem 0.75rem",
-                  fontSize: "0.875rem", outline: "none",
+                  fontSize: "max(16px, 1rem)", outline: "none",
                   background: "var(--panel)", border: "1px solid var(--line)", color: "var(--ink)",
                   fontFamily: "inherit",
                 }}
